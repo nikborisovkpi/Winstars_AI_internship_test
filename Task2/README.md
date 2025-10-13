@@ -5,12 +5,12 @@ In this task, you will work on building your ML pipeline that consists of 2 mode
 totally different tasks. The main goal is to understand what the user is asking (NLP) and check if
 he is correct or not (Computer Vision).
 You will need to:
-    * find or collect an animal classification/detection dataset that contains at least 10
-    classes of animals.
-    * train NER model for extracting animal titles from the text. Please use some
-    transformer-based model (not LLM).
-    * Train the animal classification model on your dataset.
-    * Build a pipeline that takes as inputs the text message and the image.
+- find or collect an animal classification/detection dataset that contains at least 10
+classes of animals.
+- train NER model for extracting animal titles from the text. Please use some
+transformer-based model (not LLM).
+- Train the animal classification model on your dataset.
+- Build a pipeline that takes as inputs the text message and the image.
  
 
 In general, the flow should be the following:
@@ -22,11 +22,11 @@ In general, the flow should be the following:
  
 
 The solution should contain:
-    * Jupyter notebook with exploratory data analysis of your dataset;
-    * Parametrized train and inference .py files for the NER model;
-    * Parametrized train and inference .py files for the Image Classification model;
-    * Python script for the entire pipeline that takes 2 inputs (text and image) and provides
-    1 boolean value as an output.
+- Jupyter notebook with exploratory data analysis of your dataset;
+- Parametrized train and inference .py files for the NER model;
+- Parametrized train and inference .py files for the Image Classification model;
+- Python script for the entire pipeline that takes 2 inputs (text and image) and provides
+1 boolean value as an output.
 
 
 ### Completing the task:
@@ -43,19 +43,31 @@ The solution should contain:
 
 ### Usage example:
 First, let's navigate to the Task 2 folder:
->cd Task2
+```
+cd Task2
+```
 
 To train the CNN model:
-> python image_train.py --output_path ./CNN_model.pth
+```
+python image_train.py --output_path ./CNN_model.pth
+```
 
 To use the trained CNN model:
-> python image_inference.py --model_path CNN_model.pth --image_path ./test_images/butterfly.jpg
+```
+python image_inference.py --model_path CNN_model.pth --image_path ./test_images/butterfly.jpg
+```
 
 To train the ner model:
-> python ner_train.py --epochs 5 --num_samples 500 --batch_size 32 --output_dir ./ner_model
+```
+python ner_train.py --epochs 5 --num_samples 500 --batch_size 32 --output_dir ./ner_model
+```
 
 To use the trained ner model:
-> python ner_inference.py --model_dir ./ner_model --text "Horse is running across the field."
+```
+python ner_inference.py --model_dir ./ner_model --text "Horse is running across the field."
+```
 
 To use main pipeline file:
-> python pipeline.py "Dog is running across the field." ./test_images/dog.jpg
+```
+python pipeline.py "Dog is running across the field." ./test_images/dog.jpg
+```
