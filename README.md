@@ -26,3 +26,9 @@ classes of animals.
 transformer-based model (not LLM).
 3) Train the animal classification model on your dataset.
 4) Build a pipeline that takes as inputs the text message and the image.
+
+
+#### Before starting install all neccessary libs:
+```
+pip install -r requirements.txt
+```
